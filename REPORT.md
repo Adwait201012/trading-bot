@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-11-30 22:53 IST
+**Last updated:** 2026-12-01 21:58 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -21,7 +21,7 @@
 | KOTAKBANK | 31 | ₹500.00 | ₹496.20 | ₹554.60 | ₹15,500.00 |
 | BAJAJFINSV | 8 | ₹1849.00 | ₹1829.32 | ₹2095.80 | ₹14,792.00 |
 | INFY | 13 | ₹1151.30 | ₹1148.87 | ₹1331.71 | ₹14,966.90 |
-| HCLTECH | 11 | ₹1424.10 | ₹1381.38 | ₹1629.60 | ₹15,665.10 |
+| HCLTECH | 11 | ₹1424.10 | ₹1391.76 | ₹1629.60 | ₹15,665.10 |
 
 ## 📋 Trade History (90 closed | Win rate 34% | Total P&L ₹+3,194.04)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
