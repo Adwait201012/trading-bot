@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-02 06:53 IST
+**Last updated:** 2026-12-02 07:15 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -20,8 +20,8 @@
 | KOTAKBANK | 31 | ₹500.00 | ₹504.11 | ₹554.60 | ₹15,500.00 |
 | BAJFINANCE | 14 | ₹1085.50 | ₹1052.16 | ₹1229.04 | ₹15,197.00 |
 | TCS | 6 | ₹2552.70 | ₹2464.28 | ₹2928.01 | ₹15,316.20 |
-| HDFCBANK | 18 | ₹850.30 | ₹811.12 | ₹948.25 | ₹15,305.40 |
-| INFY | 13 | ₹1147.50 | ₹1076.33 | ₹1325.43 | ₹14,917.50 |
+| HDFCBANK | 18 | ₹850.30 | ₹826.92 | ₹948.25 | ₹15,305.40 |
+| INFY | 13 | ₹1147.50 | ₹1112.30 | ₹1325.43 | ₹14,917.50 |
 
 ## 📋 Trade History (94 closed | Win rate 34% | Total P&L ₹+2,759.34)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
