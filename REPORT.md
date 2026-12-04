@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-04 05:16 IST
+**Last updated:** 2026-12-04 05:35 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -16,11 +16,11 @@
 ## 📂 Open Positions
 | Stock | Qty | Entry | Stop | Target | Est. Value |
 |---|---|---|---|---|---|
-| AXISBANK | 11 | ₹1388.60 | ₹1411.64 | ₹1558.95 | ₹15,274.60 |
-| KOTAKBANK | 31 | ₹500.00 | ₹516.04 | ₹554.60 | ₹15,500.00 |
+| AXISBANK | 11 | ₹1388.60 | ₹1412.81 | ₹1558.95 | ₹15,274.60 |
+| KOTAKBANK | 31 | ₹500.00 | ₹516.52 | ₹554.60 | ₹15,500.00 |
 | BAJFINANCE | 14 | ₹1085.50 | ₹1058.37 | ₹1229.04 | ₹15,197.00 |
 | TCS | 6 | ₹2552.70 | ₹2473.89 | ₹2928.01 | ₹15,316.20 |
-| HDFCBANK | 18 | ₹850.30 | ₹840.50 | ₹948.25 | ₹15,305.40 |
+| HDFCBANK | 18 | ₹850.30 | ₹841.18 | ₹948.25 | ₹15,305.40 |
 | INFY | 13 | ₹1147.50 | ₹1138.59 | ₹1325.43 | ₹14,917.50 |
 
 ## 📋 Trade History (94 closed | Win rate 34% | Total P&L ₹+2,759.34)
