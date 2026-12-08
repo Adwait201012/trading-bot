@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-08 14:55 IST
+**Last updated:** 2026-12-08 15:33 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -21,7 +21,7 @@
 | ICICIBANK | 9 | ₹1661.00 | ₹1616.51 | ₹1851.57 | ₹14,949.00 |
 | SBIN | 13 | ₹1126.90 | ₹1093.09 | ₹1257.31 | ₹14,649.70 |
 | BAJFINANCE | 14 | ₹1060.50 | ₹1048.09 | ₹1205.58 | ₹14,847.00 |
-| TCS | 5 | ₹2667.10 | ₹2507.04 | ₹3067.24 | ₹13,335.50 |
+| TCS | 5 | ₹2667.10 | ₹2587.09 | ₹3067.24 | ₹13,335.50 |
 
 ## 📋 Trade History (98 closed | Win rate 35% | Total P&L ₹+3,220.74)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
