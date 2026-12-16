@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-16 15:26 IST
+**Last updated:** 2026-12-16 15:39 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -21,7 +21,7 @@
 | ICICIBANK | 9 | ₹1661.00 | ₹1628.05 | ₹1851.57 | ₹14,949.00 |
 | BAJFINANCE | 14 | ₹1060.50 | ₹1072.53 | ₹1205.58 | ₹14,847.00 |
 | KOTAKBANK | 30 | ₹516.85 | ₹503.14 | ₹572.28 | ₹15,505.50 |
-| WIPRO | 82 | ₹188.67 | ₹178.37 | ₹214.41 | ₹15,470.94 |
+| WIPRO | 82 | ₹188.67 | ₹183.01 | ₹214.41 | ₹15,470.94 |
 
 ## 📋 Trade History (101 closed | Win rate 34% | Total P&L ₹+2,208.14)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
