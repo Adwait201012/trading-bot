@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-16 03:56 IST
+**Last updated:** 2026-12-16 04:18 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -8,10 +8,10 @@
 | Metric | Value |
 |---|---|
 | Starting Capital | ₹100,000.00 |
-| Current Value | ₹102,918.24 |
-| Cash Available | ₹12,387.04 |
-| Total P&L | 🟢 ₹+2,918.24 (+2.92%) |
-| Drawdown from Peak | 🟢 -2.92% |
+| Current Value | ₹102,521.74 |
+| Cash Available | ₹11,290.64 |
+| Total P&L | 🟢 ₹+2,521.74 (+2.52%) |
+| Drawdown from Peak | 🟢 -2.52% |
 
 ## 📂 Open Positions
 | Stock | Qty | Entry | Stop | Target | Est. Value |
@@ -19,13 +19,15 @@
 | AXISBANK | 11 | ₹1388.60 | ₹1428.81 | ₹1558.95 | ₹15,274.60 |
 | HDFCBANK | 18 | ₹850.30 | ₹855.15 | ₹948.25 | ₹15,305.40 |
 | ICICIBANK | 9 | ₹1661.00 | ₹1628.05 | ₹1851.57 | ₹14,949.00 |
-| SBIN | 13 | ₹1126.90 | ₹1106.77 | ₹1257.31 | ₹14,649.70 |
 | BAJFINANCE | 14 | ₹1060.50 | ₹1072.53 | ₹1205.58 | ₹14,847.00 |
-| KOTAKBANK | 30 | ₹516.85 | ₹494.68 | ₹572.28 | ₹15,505.50 |
+| KOTAKBANK | 30 | ₹516.85 | ₹499.06 | ₹572.28 | ₹15,505.50 |
+| SBIN | 14 | ₹1096.40 | ₹1050.12 | ₹1212.11 | ₹15,349.60 |
 
-## 📋 Trade History (99 closed | Win rate 34% | Total P&L ₹+2,918.24)
+## 📋 Trade History (100 closed | Win rate 34% | Total P&L ₹+2,521.74)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
 |---|---|---|---|---|---|---|
+| 2026-12-16 04:18 | 🟢 BUY | SBIN | 14 | ₹1096.40 | — |  |
+| 2026-12-16 04:18 | 🔴 SELL | SBIN | 13 | ₹1096.40 | ₹-396.50 | trailing_stop |
 | 2026-12-16 03:56 | 🟢 BUY | KOTAKBANK | 30 | ₹516.85 | — |  |
 | 2026-12-16 03:56 | 🔴 SELL | TCS | 5 | ₹2606.60 | ₹-302.50 | trailing_stop |
 | 2026-12-08 14:55 | 🟢 BUY | TCS | 5 | ₹2667.10 | — |  |
@@ -39,8 +41,6 @@
 | 2026-12-02 06:53 | 🟢 BUY | INFY | 13 | ₹1147.50 | — |  |
 | 2026-12-02 06:53 | 🟢 BUY | HDFCBANK | 18 | ₹850.30 | — |  |
 | 2026-12-02 06:53 | 🔴 SELL | HCLTECH | 11 | ₹1391.00 | ₹-364.10 | trailing_stop |
-| 2026-12-02 06:53 | 🔴 SELL | INFY | 13 | ₹1147.50 | ₹-49.40 | trailing_stop |
-| 2026-12-02 04:22 | 🟢 BUY | TCS | 6 | ₹2552.70 | — |  |
 
 ---
 **Strategy:** Supertrend + RSI + MACD + ATR trailing stops + Support/Resistance
