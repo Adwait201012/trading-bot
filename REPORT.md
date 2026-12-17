@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-16 19:38 IST
+**Last updated:** 2026-12-17 10:35 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -8,10 +8,10 @@
 | Metric | Value |
 |---|---|
 | Starting Capital | ₹100,000.00 |
-| Current Value | ₹102,208.14 |
-| Cash Available | ₹10,855.70 |
-| Total P&L | 🟢 ₹+2,208.14 (+2.21%) |
-| Drawdown from Peak | 🟢 -2.21% |
+| Current Value | ₹102,128.60 |
+| Cash Available | ₹11,277.10 |
+| Total P&L | 🟢 ₹+2,128.60 (+2.13%) |
+| Drawdown from Peak | 🟢 -2.13% |
 
 ## 📂 Open Positions
 | Stock | Qty | Entry | Stop | Target | Est. Value |
@@ -20,12 +20,14 @@
 | HDFCBANK | 18 | ₹850.30 | ₹855.15 | ₹948.25 | ₹15,305.40 |
 | ICICIBANK | 9 | ₹1661.00 | ₹1628.05 | ₹1851.57 | ₹14,949.00 |
 | BAJFINANCE | 14 | ₹1060.50 | ₹1072.53 | ₹1205.58 | ₹14,847.00 |
-| KOTAKBANK | 30 | ₹516.85 | ₹503.14 | ₹572.28 | ₹15,505.50 |
-| WIPRO | 82 | ₹188.67 | ₹188.36 | ₹214.41 | ₹15,470.94 |
+| KOTAKBANK | 30 | ₹516.85 | ₹503.33 | ₹572.28 | ₹15,505.50 |
+| TCS | 6 | ₹2495.00 | ₹2344.92 | ₹2870.19 | ₹14,970.00 |
 
-## 📋 Trade History (101 closed | Win rate 34% | Total P&L ₹+2,208.14)
+## 📋 Trade History (102 closed | Win rate 33% | Total P&L ₹+2,128.60)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
 |---|---|---|---|---|---|---|
+| 2026-12-17 10:34 | 🟢 BUY | TCS | 6 | ₹2495.00 | — |  |
+| 2026-12-17 10:34 | 🔴 SELL | WIPRO | 82 | ₹187.70 | ₹-79.54 | trailing_stop |
 | 2026-12-16 15:26 | 🟢 BUY | WIPRO | 82 | ₹188.67 | — |  |
 | 2026-12-16 15:26 | 🔴 SELL | SBIN | 14 | ₹1074.00 | ₹-313.60 | signal |
 | 2026-12-16 04:18 | 🟢 BUY | SBIN | 14 | ₹1096.40 | — |  |
@@ -39,8 +41,6 @@
 | 2026-12-07 20:13 | 🔴 SELL | INFY | 13 | ₹1171.30 | ₹+309.40 | trailing_stop |
 | 2026-12-07 20:13 | 🔴 SELL | TCS | 6 | ₹2546.00 | ₹-40.20 | trailing_stop |
 | 2026-12-04 06:21 | 🟢 BUY | ICICIBANK | 9 | ₹1661.00 | — |  |
-| 2026-12-04 06:21 | 🔴 SELL | BAJFINANCE | 14 | ₹1057.60 | ₹-390.60 | trailing_stop |
-| 2026-12-02 06:53 | 🟢 BUY | INFY | 13 | ₹1147.50 | — |  |
 
 ---
 **Strategy:** Supertrend + RSI + MACD + ATR trailing stops + Support/Resistance
