@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-17 16:02 IST
+**Last updated:** 2026-12-18 10:04 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -8,24 +8,26 @@
 | Metric | Value |
 |---|---|
 | Starting Capital | ₹100,000.00 |
-| Current Value | ₹102,128.60 |
-| Cash Available | ₹11,277.10 |
-| Total P&L | 🟢 ₹+2,128.60 (+2.13%) |
-| Drawdown from Peak | 🟢 -2.13% |
+| Current Value | ₹102,389.30 |
+| Cash Available | ₹12,689.40 |
+| Total P&L | 🟢 ₹+2,389.30 (+2.39%) |
+| Drawdown from Peak | 🟢 -2.39% |
 
 ## 📂 Open Positions
 | Stock | Qty | Entry | Stop | Target | Est. Value |
 |---|---|---|---|---|---|
-| AXISBANK | 11 | ₹1388.60 | ₹1428.81 | ₹1558.95 | ₹15,274.60 |
 | HDFCBANK | 18 | ₹850.30 | ₹855.15 | ₹948.25 | ₹15,305.40 |
 | ICICIBANK | 9 | ₹1661.00 | ₹1628.05 | ₹1851.57 | ₹14,949.00 |
 | BAJFINANCE | 14 | ₹1060.50 | ₹1072.53 | ₹1205.58 | ₹14,847.00 |
-| KOTAKBANK | 30 | ₹516.85 | ₹503.33 | ₹572.28 | ₹15,505.50 |
-| TCS | 6 | ₹2495.00 | ₹2420.15 | ₹2870.19 | ₹14,970.00 |
+| KOTAKBANK | 30 | ₹516.85 | ₹508.23 | ₹572.28 | ₹15,505.50 |
+| TCS | 6 | ₹2495.00 | ₹2435.67 | ₹2870.19 | ₹14,970.00 |
+| AXISBANK | 10 | ₹1412.30 | ₹1349.84 | ₹1568.45 | ₹14,123.00 |
 
-## 📋 Trade History (102 closed | Win rate 33% | Total P&L ₹+2,128.60)
+## 📋 Trade History (103 closed | Win rate 34% | Total P&L ₹+2,389.30)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
 |---|---|---|---|---|---|---|
+| 2026-12-18 10:03 | 🟢 BUY | AXISBANK | 10 | ₹1412.30 | — |  |
+| 2026-12-18 10:03 | 🔴 SELL | AXISBANK | 11 | ₹1412.30 | ₹+260.70 | trailing_stop |
 | 2026-12-17 10:34 | 🟢 BUY | TCS | 6 | ₹2495.00 | — |  |
 | 2026-12-17 10:34 | 🔴 SELL | WIPRO | 82 | ₹187.70 | ₹-79.54 | trailing_stop |
 | 2026-12-16 15:26 | 🟢 BUY | WIPRO | 82 | ₹188.67 | — |  |
@@ -39,8 +41,6 @@
 | 2026-12-07 20:13 | 🟢 BUY | BAJFINANCE | 14 | ₹1060.50 | — |  |
 | 2026-12-07 20:13 | 🟢 BUY | SBIN | 13 | ₹1126.90 | — |  |
 | 2026-12-07 20:13 | 🔴 SELL | INFY | 13 | ₹1171.30 | ₹+309.40 | trailing_stop |
-| 2026-12-07 20:13 | 🔴 SELL | TCS | 6 | ₹2546.00 | ₹-40.20 | trailing_stop |
-| 2026-12-04 06:21 | 🟢 BUY | ICICIBANK | 9 | ₹1661.00 | — |  |
 
 ---
 **Strategy:** Supertrend + RSI + MACD + ATR trailing stops + Support/Resistance
