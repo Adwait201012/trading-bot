@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-21 11:13 IST
+**Last updated:** 2026-12-21 11:53 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -21,7 +21,7 @@
 | KOTAKBANK | 30 | ₹516.85 | ₹508.23 | ₹572.28 | ₹15,505.50 |
 | TCS | 6 | ₹2495.00 | ₹2463.80 | ₹2870.19 | ₹14,970.00 |
 | AXISBANK | 10 | ₹1412.30 | ₹1363.24 | ₹1568.45 | ₹14,123.00 |
-| ICICIBANK | 9 | ₹1624.40 | ₹1560.56 | ₹1784.00 | ₹14,619.60 |
+| ICICIBANK | 9 | ₹1624.40 | ₹1575.67 | ₹1784.00 | ₹14,619.60 |
 
 ## 📋 Trade History (104 closed | Win rate 34% | Total P&L ₹+2,059.90)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
