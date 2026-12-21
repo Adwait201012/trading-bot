@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-18 15:57 IST
+**Last updated:** 2026-12-21 11:13 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -8,24 +8,26 @@
 | Metric | Value |
 |---|---|
 | Starting Capital | ₹100,000.00 |
-| Current Value | ₹102,389.30 |
+| Current Value | ₹102,059.90 |
 | Cash Available | ₹12,689.40 |
-| Total P&L | 🟢 ₹+2,389.30 (+2.39%) |
-| Drawdown from Peak | 🟢 -2.39% |
+| Total P&L | 🟢 ₹+2,059.90 (+2.06%) |
+| Drawdown from Peak | 🟢 -2.06% |
 
 ## 📂 Open Positions
 | Stock | Qty | Entry | Stop | Target | Est. Value |
 |---|---|---|---|---|---|
 | HDFCBANK | 18 | ₹850.30 | ₹855.15 | ₹948.25 | ₹15,305.40 |
-| ICICIBANK | 9 | ₹1661.00 | ₹1628.05 | ₹1851.57 | ₹14,949.00 |
 | BAJFINANCE | 14 | ₹1060.50 | ₹1072.53 | ₹1205.58 | ₹14,847.00 |
 | KOTAKBANK | 30 | ₹516.85 | ₹508.23 | ₹572.28 | ₹15,505.50 |
 | TCS | 6 | ₹2495.00 | ₹2463.80 | ₹2870.19 | ₹14,970.00 |
 | AXISBANK | 10 | ₹1412.30 | ₹1363.24 | ₹1568.45 | ₹14,123.00 |
+| ICICIBANK | 9 | ₹1624.40 | ₹1560.56 | ₹1784.00 | ₹14,619.60 |
 
-## 📋 Trade History (103 closed | Win rate 34% | Total P&L ₹+2,389.30)
+## 📋 Trade History (104 closed | Win rate 34% | Total P&L ₹+2,059.90)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
 |---|---|---|---|---|---|---|
+| 2026-12-21 11:13 | 🟢 BUY | ICICIBANK | 9 | ₹1624.40 | — |  |
+| 2026-12-21 11:13 | 🔴 SELL | ICICIBANK | 9 | ₹1624.40 | ₹-329.40 | trailing_stop |
 | 2026-12-18 10:03 | 🟢 BUY | AXISBANK | 10 | ₹1412.30 | — |  |
 | 2026-12-18 10:03 | 🔴 SELL | AXISBANK | 11 | ₹1412.30 | ₹+260.70 | trailing_stop |
 | 2026-12-17 10:34 | 🟢 BUY | TCS | 6 | ₹2495.00 | — |  |
@@ -39,8 +41,6 @@
 | 2026-12-08 14:55 | 🟢 BUY | TCS | 5 | ₹2667.10 | — |  |
 | 2026-12-08 14:55 | 🔴 SELL | KOTAKBANK | 31 | ₹518.80 | ₹+582.80 | trailing_stop |
 | 2026-12-07 20:13 | 🟢 BUY | BAJFINANCE | 14 | ₹1060.50 | — |  |
-| 2026-12-07 20:13 | 🟢 BUY | SBIN | 13 | ₹1126.90 | — |  |
-| 2026-12-07 20:13 | 🔴 SELL | INFY | 13 | ₹1171.30 | ₹+309.40 | trailing_stop |
 
 ---
 **Strategy:** Supertrend + RSI + MACD + ATR trailing stops + Support/Resistance
