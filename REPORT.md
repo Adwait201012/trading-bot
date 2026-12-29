@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-29 11:41 IST
+**Last updated:** 2026-12-29 12:38 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -21,7 +21,7 @@
 | AXISBANK | 10 | ₹1412.30 | ₹1363.24 | ₹1568.45 | ₹14,123.00 |
 | ICICIBANK | 9 | ₹1624.40 | ₹1596.62 | ₹1784.00 | ₹14,619.60 |
 | BAJFINANCE | 14 | ₹1067.70 | ₹1057.59 | ₹1207.84 | ₹14,947.80 |
-| HDFCBANK | 18 | ₹850.75 | ₹818.68 | ₹930.91 | ₹15,313.50 |
+| HDFCBANK | 18 | ₹850.75 | ₹825.23 | ₹930.91 | ₹15,313.50 |
 
 ## 📋 Trade History (106 closed | Win rate 35% | Total P&L ₹+2,168.80)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
