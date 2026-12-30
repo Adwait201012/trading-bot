@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-29 17:32 IST
+**Last updated:** 2026-12-30 11:16 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -8,24 +8,28 @@
 | Metric | Value |
 |---|---|
 | Starting Capital | ₹100,000.00 |
-| Current Value | ₹102,168.80 |
-| Cash Available | ₹12,689.40 |
-| Total P&L | 🟢 ₹+2,168.80 (+2.17%) |
-| Drawdown from Peak | 🟢 -2.17% |
+| Current Value | ₹101,476.70 |
+| Cash Available | ₹12,782.20 |
+| Total P&L | 🟢 ₹+1,476.70 (+1.48%) |
+| Drawdown from Peak | 🟢 -1.48% |
 
 ## 📂 Open Positions
 | Stock | Qty | Entry | Stop | Target | Est. Value |
 |---|---|---|---|---|---|
-| KOTAKBANK | 30 | ₹516.85 | ₹508.23 | ₹572.28 | ₹15,505.50 |
-| TCS | 6 | ₹2495.00 | ₹2463.80 | ₹2870.19 | ₹14,970.00 |
 | AXISBANK | 10 | ₹1412.30 | ₹1363.24 | ₹1568.45 | ₹14,123.00 |
 | ICICIBANK | 9 | ₹1624.40 | ₹1596.62 | ₹1784.00 | ₹14,619.60 |
-| BAJFINANCE | 14 | ₹1067.70 | ₹1057.59 | ₹1207.84 | ₹14,947.80 |
+| BAJFINANCE | 14 | ₹1067.70 | ₹1081.94 | ₹1207.84 | ₹14,947.80 |
 | HDFCBANK | 18 | ₹850.75 | ₹825.23 | ₹930.91 | ₹15,313.50 |
+| KOTAKBANK | 30 | ₹506.30 | ₹484.11 | ₹561.78 | ₹15,189.00 |
+| TECHM | 16 | ₹906.35 | ₹853.44 | ₹1038.62 | ₹14,501.60 |
 
-## 📋 Trade History (106 closed | Win rate 35% | Total P&L ₹+2,168.80)
+## 📋 Trade History (108 closed | Win rate 34% | Total P&L ₹+1,476.70)
 | Time | Action | Stock | Qty | Price | P&L | Reason |
 |---|---|---|---|---|---|---|
+| 2026-12-30 11:16 | 🟢 BUY | TECHM | 16 | ₹906.35 | — |  |
+| 2026-12-30 11:16 | 🟢 BUY | KOTAKBANK | 30 | ₹506.30 | — |  |
+| 2026-12-30 11:16 | 🔴 SELL | TCS | 6 | ₹2432.40 | ₹-375.60 | trailing_stop |
+| 2026-12-30 11:16 | 🔴 SELL | KOTAKBANK | 30 | ₹506.30 | ₹-316.50 | trailing_stop |
 | 2026-12-29 11:41 | 🟢 BUY | HDFCBANK | 18 | ₹850.75 | — |  |
 | 2026-12-29 11:41 | 🔴 SELL | HDFCBANK | 18 | ₹850.75 | ₹+8.10 | trailing_stop |
 | 2026-12-22 10:48 | 🟢 BUY | BAJFINANCE | 14 | ₹1067.70 | — |  |
@@ -37,10 +41,6 @@
 | 2026-12-17 10:34 | 🟢 BUY | TCS | 6 | ₹2495.00 | — |  |
 | 2026-12-17 10:34 | 🔴 SELL | WIPRO | 82 | ₹187.70 | ₹-79.54 | trailing_stop |
 | 2026-12-16 15:26 | 🟢 BUY | WIPRO | 82 | ₹188.67 | — |  |
-| 2026-12-16 15:26 | 🔴 SELL | SBIN | 14 | ₹1074.00 | ₹-313.60 | signal |
-| 2026-12-16 04:18 | 🟢 BUY | SBIN | 14 | ₹1096.40 | — |  |
-| 2026-12-16 04:18 | 🔴 SELL | SBIN | 13 | ₹1096.40 | ₹-396.50 | trailing_stop |
-| 2026-12-16 03:56 | 🟢 BUY | KOTAKBANK | 30 | ₹516.85 | — |  |
 
 ---
 **Strategy:** Supertrend + RSI + MACD + ATR trailing stops + Support/Resistance
