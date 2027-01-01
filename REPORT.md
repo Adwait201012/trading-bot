@@ -1,6 +1,6 @@
 # 📈 Trading Bot — Live Portfolio Report
 
-**Last updated:** 2026-12-31 17:30 IST
+**Last updated:** 2027-01-01 11:52 IST
 
 > ⚠️ **PAPER TRADING ONLY — No real money at risk**
 
@@ -16,7 +16,7 @@
 ## 📂 Open Positions
 | Stock | Qty | Entry | Stop | Target | Est. Value |
 |---|---|---|---|---|---|
-| AXISBANK | 10 | ₹1412.30 | ₹1363.24 | ₹1568.45 | ₹14,123.00 |
+| AXISBANK | 10 | ₹1412.30 | ₹1380.50 | ₹1568.45 | ₹14,123.00 |
 | ICICIBANK | 9 | ₹1624.40 | ₹1596.62 | ₹1784.00 | ₹14,619.60 |
 | BAJFINANCE | 14 | ₹1067.70 | ₹1081.94 | ₹1207.84 | ₹14,947.80 |
 | HDFCBANK | 18 | ₹850.75 | ₹825.23 | ₹930.91 | ₹15,313.50 |
